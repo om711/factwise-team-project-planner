@@ -1,0 +1,14 @@
+# runtime data (kept out of the repo / submission)
+db/*
+!db/.gitkeep
+out/*
+!out/.gitkeep
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.DS_Store
